@@ -1,32 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>To-Do Page</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do Page</title>
+  </head>
+  <body>
+    <h1>To-Do List</h1>
 
-  <h1>To-Do List</h1>
-
-  <form action="/submittodoitem" method="POST">
-    <div>
-      <label for="item-id">Item ID:</label><br>
-      <input type="text" id="item-id" name="itemId" required>
-    </div>
-    <br>
-    <div>
-      <label for="item-name">Item Name:</label><br>
-      <input type="text" id="item-name" name="itemName" required>
-    </div>
-    <br>
-    <div>
-      <label for="item-description">Item Description:</label><br>
-      <textarea id="item-description" name="itemDescription" rows="4" cols="40"></textarea>
-    </div>
-    <br>
-    <button type="submit">Add Item</button>
-  </form>
-
-</body>
+    <form action="/submittodoitem" method="POST">
+      <div>
+        <label for="item-id">Item ID:</label><br />
+        <input type="text" id="item-id" name="itemId" required />
+      </div>
+      <br />
+      <div>
+        <label for="item-uuid">Item UUID:</label><br />
+        <input type="text" id="item-uuid" name="itemUuid" required />
+      </div>
+      <br />
+      <div>
+        <label for="item-name">Item Name:</label><br />
+        <input type="text" id="item-name" name="itemName" required />
+      </div>
+      <br />
+      <div>
+        <label for="item-description">Item Description:</label><br />
+        <textarea
+          id="item-description"
+          name="itemDescription"
+          rows="4"
+          cols="40"
+        ></textarea>
+      </div>
+      <br />
+      <button type="submit">Add Item</button>
+    </form>
+  </body>
 </html>
